@@ -1,0 +1,11 @@
+{
+ "page": "out/index.html",
+ "url": null,
+ "root": null,
+ "kind": "service",
+ "category": "Human-centered digital product and engineering studio",
+ "primary": "Start a conversation",
+ "rounds": 3,
+ "start": "2026-12-13T00:37:28.871Z",
+ "by": "gate.mjs --start"
+}
